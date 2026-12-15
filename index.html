@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#16210f" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="The 2026 annual review of the Alrawdah Springs IT &amp; Digital Department." />
+    <title>Annual Review 2026 · Alrawdah Springs IT &amp; Digital Department</title>
+    <script>
+      // Before first paint: the viewport height (layout never relies on CSS viewport units) and
+      // the reading direction for the chosen language (?lang=ar, then the stored choice).
+      (function () {
+        var root = document.documentElement;
+        root.style.setProperty('--app-h', window.innerHeight + 'px');
+        var lang = 'en';
+        try {
+          var q = new URLSearchParams(window.location.search).get('lang');
+          var s = window.localStorage.getItem('annual-review-lang');
+          lang = q === 'ar' || q === 'en' ? q : s === 'ar' ? 'ar' : 'en';
+        } catch (e) {}
+        root.lang = lang;
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      })();
+    </script>
+    <script type="module" crossorigin src="/yearly-report-2026/assets/index-LVgumYSU.js"></script>
+    <link rel="stylesheet" crossorigin href="/yearly-report-2026/assets/index-Choc2Y9R.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#numbers" data-t="skip">Skip to content</a>
+
+    <!-- Behind the page: the chapter colour (scrubbed by motion.js), then the WebGL canvas (trophy) -->
+    <div class="stage-bg" id="stage-bg" aria-hidden="true"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <!-- Header: transparent over the hero, a frosted bar once scrolled; colours follow the chapter below it -->
+    <header class="runhead" id="runhead" data-theme="dark">
+      <a class="runhead__issue" href="#cover" data-t="head.review">Annual Review 2026</a>
+      <nav class="runhead__nav" aria-label="Chapters" data-t-aria="nav.aria">
+        <a href="#numbers" data-t="nav.numbers">Numbers</a>
+        <a href="#projects" data-t="nav.projects">Projects</a>
+        <a href="#awards" data-t="nav.awards">Awards</a>
+        <a href="#design" data-t="nav.design">Design</a>
+        <a href="#marketing" data-t="nav.marketing">Marketing</a>
+        <a href="#results" data-t="nav.results">Results</a>
+        <a href="#value" data-t="nav.value">Value</a>
+      </nav>
+      <div class="langswitch" id="langswitch" role="group" aria-label="Language" data-t-aria="lang.group">
+        <button class="langswitch__btn" type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <span class="langswitch__sep" aria-hidden="true">|</span>
+        <button class="langswitch__btn" type="button" data-lang="ar" lang="ar" aria-pressed="false">عربي</button>
+      </div>
+      <span class="runhead__progress" id="read-progress" aria-hidden="true"></span>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero" id="cover" data-theme="dark" aria-labelledby="cover-title">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="page hero__inner">
+          <h1 class="hero__title" id="cover-title">
+            <span class="sr-only" data-t="head.review">Annual Review 2026</span>
+            <span class="hero__year" aria-hidden="true"><span data-year></span>.</span>
+          </h1>
+          <div class="bottle-slot hero__bottle" data-bottle="hero" aria-hidden="true"></div>
+          <p class="hero__tag" data-t="hero.tag"></p>
+          <a class="hero__cue" href="#numbers"><span data-t="hero.cue">Scroll</span><span class="hero__cue-line" aria-hidden="true"></span></a>
+        </div>
+      </section>
+
+      <!-- Chapter 01: numbers -->
+      <section class="chapter" id="numbers" data-theme="light" aria-labelledby="numbers-title">
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 01</p>
+            <h2 class="opener__title reveal-line" id="numbers-title" data-t-title="ch.numbers"><span>By the <em>numbers</em></span></h2>
+          </header>
+          <div class="keynums" id="keynums" role="region" aria-label="The year in five numbers" data-t-aria="key.aria">
+            <ol class="keynums__list" id="keynums-list"></ol>
+          </div>
+          <blockquote class="statement">
+            <p id="numbers-quote"></p>
+          </blockquote>
+          <ol class="figures grid" id="stats"></ol>
+        </div>
+      </section>
+
+      <!-- Chapter 02: projects -->
+      <section class="chapter" id="projects" data-theme="dark" aria-labelledby="projects-title">
+        <div class="glow glow--top" aria-hidden="true"></div>
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 02</p>
+            <h2 class="opener__title reveal-line" id="projects-title" data-t-title="ch.projects"><span>What we <em>built</em></span></h2>
+            <p class="opener__dek" id="projects-lede"></p>
+          </header>
+          <section class="showcase" id="showcase" aria-labelledby="showcase-title"></section>
+          <section class="others" id="others-block" aria-labelledby="others-title">
+            <h3 class="others__title" id="others-title" data-t="projects.others">More projects</h3>
+            <ul class="others__list" id="others"></ul>
+          </section>
+          <blockquote class="statement">
+            <p id="projects-quote"></p>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- Chapter 03: awards (ceremony) -->
+      <section class="chapter" id="awards" data-theme="awards" aria-labelledby="awards-title">
+        <div class="glow glow--spot" aria-hidden="true"></div>
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 03</p>
+            <h2 class="opener__title reveal-line" id="awards-title" data-t-title="ch.awards"><span>The <em>Nominations</em></span></h2>
+            <p class="opener__dek" id="awards-lede"></p>
+          </header>
+          <div class="awards grid" id="awards-spread">
+            <figure class="trophy">
+              <div class="trophy__stage" id="trophy-stage" aria-hidden="true">
+                <div class="medal">
+                  <span class="medal__year" data-year></span>
+                  <span class="medal__label smallcaps" data-t="awards.medal">Annual Review</span>
+                </div>
+              </div>
+              <figcaption class="smallcaps trophy__caption" id="trophy-caption"></figcaption>
+            </figure>
+            <ol class="noms" id="noms"></ol>
+          </div>
+          <section class="recog" id="recognition" aria-labelledby="recognition-title"></section>
+          <div class="firsts grid">
+            <h3 class="firsts__title smallcaps" data-t="awards.firsts">Firsts of 2026</h3>
+            <ol class="firsts__list" id="firsts"></ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04: design -->
+      <section class="chapter" id="design" data-theme="light" aria-labelledby="design-title">
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 04 · <span data-t="nav.design">Design</span></p>
+            <h2 class="opener__title reveal-line" id="design-title"></h2>
+            <p class="opener__dek" id="design-lede"></p>
+          </header>
+
+          <div class="rhythm grid">
+            <figure class="chart">
+              <figcaption class="chart__head">
+                <span class="smallcaps" data-t="design.chart">Campaigns per month</span>
+                <span class="chart__peak" id="peak-label"></span>
+              </figcaption>
+              <ol class="bars" id="bars" aria-label="Design campaigns per month" data-t-aria="design.chartAria"></ol>
+            </figure>
+            <ul class="side-figures" id="insight-stats"></ul>
+          </div>
+
+          <div class="tabs" id="month-tabs" role="toolbar" aria-label="Filter the work by month" data-t-aria="design.tabs"></div>
+          <div class="work" id="work"></div>
+
+          <section class="videos" id="videos" aria-labelledby="videos-title">
+            <header class="videos__head">
+              <h3 class="videos__title" id="videos-title" data-t="videos.title">Video campaigns</h3>
+              <p class="videos__dek" id="videos-lede"></p>
+            </header>
+            <div class="vindex" id="vindex"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Chapter 05: marketing year -->
+      <section class="chapter" id="marketing" data-theme="dark" aria-labelledby="marketing-title">
+        <div class="glow glow--top" aria-hidden="true"></div>
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 05</p>
+            <h2 class="opener__title reveal-line" id="marketing-title" data-t-title="ch.marketing"><span>Out in the <em>community</em></span></h2>
+            <p class="opener__dek" id="marketing-lede"></p>
+          </header>
+          <section class="community" id="community" aria-labelledby="community-title"></section>
+          <section class="mtl" id="mtimeline" aria-labelledby="mtimeline-title"></section>
+        </div>
+      </section>
+
+      <!-- Chapter 06: results -->
+      <section class="chapter" id="results" data-theme="light" aria-labelledby="results-title">
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 06</p>
+            <h2 class="opener__title reveal-line" id="results-title" data-t-title="ch.results"><span><em>Results</em></span></h2>
+          </header>
+          <div class="revenue" id="revenue"></div>
+          <ol class="results grid" id="result-tiles"></ol>
+        </div>
+      </section>
+
+      <!-- Chapter 07: value created (estimate) -->
+      <section class="chapter" id="value" data-theme="dark" aria-labelledby="value-title">
+        <div class="glow glow--top" aria-hidden="true"></div>
+        <div class="page">
+          <header class="opener">
+            <p class="opener__label"><span data-t="chapter">Chapter</span> 07</p>
+            <h2 class="opener__title reveal-line" id="value-title" data-t-title="ch.value"><span>Value <em>created</em></span></h2>
+            <p class="opener__dek" id="value-lede"></p>
+          </header>
+          <div class="value" id="value-body"></div>
+        </div>
+      </section>
+
+      <!-- Curtain call -->
+      <section class="chapter curtain" id="closing" data-theme="dark" aria-labelledby="closing-title">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="page curtain__inner">
+          <p class="curtain__kicker" data-t="curtain.kicker">Curtain call</p>
+          <h2 class="curtain__title reveal-line" id="closing-title"><span data-t="curtain.title">2026: delivered.</span></h2>
+          <div class="bottle-slot curtain__bottle" data-bottle="closing" aria-hidden="true"></div>
+          <p class="curtain__text" data-t="curtain.text">Thank you for a year of trust and support. More systems, sharper design and stronger results are on the way.</p>
+          <ul class="figures-row" id="closing-figures" aria-label="Headline numbers" data-t-aria="cover.figures"></ul>
+          <p class="curtain__ahead" data-t-html="curtain.ahead">Looking ahead to <em>2027</em></p>
+          <p class="curtain__dept" data-dept></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div class="overlay lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+      <div class="overlay__backdrop" data-close></div>
+      <figure class="lightbox__figure">
+        <div class="lightbox__media" id="lb-media">
+          <img id="lb-img" alt="" decoding="async" />
+        </div>
+        <figcaption class="lightbox__caption">
+          <span class="lightbox__title" id="lb-title"></span>
+          <span class="lightbox__meta smallcaps" id="lb-meta"></span>
+          <span class="lightbox__count smallcaps" id="lb-count"></span>
+        </figcaption>
+      </figure>
+      <button class="lb-btn lightbox__close" type="button" data-close aria-label="Close">Close</button>
+      <button class="lb-btn lightbox__nav lightbox__nav--prev" type="button" id="lb-prev" aria-label="Previous image">←</button>
+      <button class="lb-btn lightbox__nav lightbox__nav--next" type="button" id="lb-next" aria-label="Next image">→</button>
+    </div>
+
+  </body>
+</html>
